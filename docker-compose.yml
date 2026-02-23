@@ -1,0 +1,9 @@
+services:
+  dns-monitor:
+    container_name: dns-monitor
+    image: kenh108/dns-monitor:latest
+    restart: unless-stopped
+    environment:
+      - TZ=
+      - TELEGRAM_BOT_TOKEN=
+      - TELEGRAM_CHAT_ID=
