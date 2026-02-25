@@ -1,9 +1,11 @@
 services:
-  dns-monitor:
-    container_name: dns-monitor
+  dns-monitor-dev:
+    container_name: dns-monitor-dev
     image: kenh108/dns-monitor:latest
     restart: unless-stopped
     environment:
       - TZ=
+      - CHECK_INTERVAL=
       - TELEGRAM_BOT_TOKEN=
       - TELEGRAM_CHAT_ID=
+
